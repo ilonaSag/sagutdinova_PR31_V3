@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name = "blue">#59E1FF</color>
+    <color name ="sini">#1750E0</color>
+    <color name ="pin">#F461DD</color>
+    <style name="MyNumberPickerStyle" parent="ThemeOverlay.AppCompat.Light">
+        <item name="android:textColor">@color/black</item>
+        <item name="colorControlNormal">@color/black</item>
+    </style>
+</resources>
